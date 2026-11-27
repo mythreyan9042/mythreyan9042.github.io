@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" font-family="sans-serif" fill="none"><rect width="600" height="450" fill="#12090c"/>
+<g stroke="#ffffff14"><path d="M0 90H600M0 180H600M0 270H600M0 360H600M120 0V450M240 0V450M360 0V450M480 0V450"/></g>
+<ellipse cx="300" cy="225" rx="125" ry="165" stroke="#b3a5a6" stroke-width="3"/>
+<g stroke="#ff2d45" stroke-width="3"><path d="M225 190q27-22 54 0q-27 22-54 0zM321 190q27-22 54 0q-27 22-54 0zM262 305q38 20 76 0M300 205v55h-14M150 90V55h35M450 90V55h-35M150 360v35h35M450 360v35h-35"/></g>
+<g fill="#f6efe9"><circle cx="225" cy="190" r="4"/><circle cx="252" cy="179" r="4"/><circle cx="279" cy="190" r="4"/><circle cx="321" cy="190" r="4"/><circle cx="348" cy="179" r="4"/><circle cx="375" cy="190" r="4"/><text x="24" y="32" font-size="16">Eye closure · Blink rate · Head tilt</text><text x="576" y="432" font-size="14" text-anchor="end">Illustration</text></g></svg>
